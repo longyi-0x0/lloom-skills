@@ -1,0 +1,20 @@
+{
+  "name": "@lonyi/lloom-skills",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/longyi-0x0/lloom-skills.git"
+  },
+  "exports": {
+    "./guide": "./guide.cjs"
+  },
+  "files": [
+    "guide.cjs",
+    "guide.d.cts",
+    "lloom",
+    "lloom-design",
+    "lloom-implement",
+    "LICENSE"
+  ]
+}
