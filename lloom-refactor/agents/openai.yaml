@@ -1,0 +1,4 @@
+interface:
+  display_name: "lloom 交互重构"
+  short_description: "直接编辑 lloom 源码，迁移组件引用和状态事件，并验证交互流"
+  default_prompt: "使用 $lloom-refactor 直接修改 .lloom 源文件，先分析状态与事件影响，再编辑并验证关键交互。"

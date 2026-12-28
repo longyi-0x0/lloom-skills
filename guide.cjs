@@ -7,4 +7,5 @@ exports.references = {
   composition: readFileSync(join(__dirname, "lloom/references/composition.md"), "utf8"),
   editing: readFileSync(join(__dirname, "lloom-design/references/editing.md"), "utf8"),
   verification: readFileSync(join(__dirname, "lloom-design/references/verification.md"), "utf8"),
+  refactor: readFileSync(join(__dirname, "lloom-refactor/references/refactor.md"), "utf8"),
 };
